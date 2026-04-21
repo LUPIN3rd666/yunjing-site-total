@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>云境香藏｜非遗藏香数字化体验平台</title>
+  <meta name="description" content="云境香藏：融合非遗藏香、数字定制、香文化与在线购买的一体化体验网站。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="云境香藏首页">
+        <div class="brand-mark">香</div>
+        <div>
+          <div class="brand-cn">云境香藏</div>
+          <div class="brand-en">AI Incense · Tibetan Heritage</div>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="打开菜单" aria-expanded="false">☰</button>
+
+      <nav class="main-nav">
+        <a href="index.html">首页</a>
+        <a href="studio.html">3D定制</a>
+        <a href="culture.html">香文化</a>
+        <a href="member.html">会员中心</a>
+        <a href="contact.html">联系我们</a>
+        <a class="nav-cta" href="shop.html">在线购买</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="studio section" id="studio">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">3D定制</span>
+          <h2>数字藏香工坊</h2>
+          <p>以“香材选择 + 器型预览 + 购买转化”为核心，模拟项目书中的数字化定制体验。</p>
+        </div>
+
+        <div class="studio-layout">
+          <div class="ingredients-panel card">
+            <div class="panel-title-row">
+              <h3>基于《四部医典》香料选择</h3>
+              <span class="pill">草本配伍</span>
+            </div>
+            <div class="ingredient-grid">
+              <article class="ingredient-item active">
+                <img src="ingredient-musk.jpg" alt="麝香香材展示图" />
+                <div>
+                  <h4>麝香</h4>
+                  <p>暖香、静意、适合空间氛围塑造</p>
+                </div>
+              </article>
+              <article class="ingredient-item">
+                <img src="ingredient-agarwood.jpg" alt="沉香香材展示图" />
+                <div>
+                  <h4>沉香</h4>
+                  <p>木质醇厚，适合礼赠与高端场景</p>
+                </div>
+              </article>
+              <article class="ingredient-item">
+                <img src="ingredient-sandalwood.jpg" alt="檀香香材展示图" />
+                <div>
+                  <h4>檀香</h4>
+                  <p>清润柔和，适合日常居家用香</p>
+                </div>
+              </article>
+              <article class="ingredient-item">
+                <img src="ingredient-saffron.jpg" alt="藏红花香材展示图" />
+                <div>
+                  <h4>藏红花</h4>
+                  <p>色彩鲜明，增强辨识度与文化记忆点</p>
+                </div>
+              </article>
+            </div>
+            <div class="formula-box">
+              <div class="formula-row"><span>功效方向</span><strong>安神 · 净室 · 日常香氛</strong></div>
+              <div class="formula-row"><span>推荐搭配</span><strong>沉香 / 檀香 / 藏红花</strong></div>
+              <div class="formula-row"><span>用户标签</span><strong>初次用香 / 文旅伴手礼 / 居家场景</strong></div>
+            </div>
+          </div>
+
+          <div class="preview-panel card">
+            <div class="panel-title-row">
+              <h3>3D建模预览区</h3>
+              <span class="pill">自由调整</span>
+            </div>
+            <div class="preview-stage">
+              <img src="incense-3d-main.jpg" alt="藏式香器与线香主视觉图" class="main-product" />
+            </div>
+            <div class="control-strip">
+              <div class="control">
+                <label>器型精致度</label>
+                <input type="range" min="1" max="100" value="68" />
+              </div>
+              <div class="control">
+                <label>香材浓度</label>
+                <input type="range" min="1" max="100" value="54" />
+              </div>
+            </div>
+            <div class="action-row">
+              <button class="icon-btn" type="button">↺</button>
+              <button class="icon-btn" type="button">⟳</button>
+              <button class="icon-btn" type="button">✧</button>
+              <a href="shop.html" class="btn btn-primary full">开启定制</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <div class="brand-cn">云境香藏</div>
+        <p>非遗藏香数字化体验与文旅融合展示站</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html">首页</a>
+        <a href="member.html">隐私</a>
+        <a href="contact.html">联系我们</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
